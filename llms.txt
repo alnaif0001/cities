@@ -1,6 +1,6 @@
 # أشياء لا تعرفها
 
-> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وعسير وحايل والقصيم والعلا والدرعية وشقراء وأشيقر: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
+> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وينبع والدمام والخبر والظهران وعسير وحايل والقصيم والعلا والدرعية وشقراء وأشيقر: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
 
 إعداد: نايف الدريويش (Naif Alduraywish). أدلة مستقلة لا تمثل أي جهة رسمية.
 
@@ -12,6 +12,8 @@
 - [أشياء لا تعرفها عن الرياض](https://riyadh.naifalduraywish.com/): المصمك والبطحاء ووادي حنيفة وكافد. النص الكامل: https://riyadh.naifalduraywish.com/llms-full.txt، والأماكن: https://riyadh.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن جدة](https://jeddah.naifalduraywish.com/): البلد وبيوت المرجان والبحر. النص الكامل: https://jeddah.naifalduraywish.com/llms-full.txt، والأماكن: https://jeddah.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الطائف](https://taif.naifalduraywish.com/): الورد والهدا والشفا وبيوت المصيف. النص الكامل: https://taif.naifalduraywish.com/llms-full.txt، والأماكن: https://taif.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن ينبع](https://yanbu.naifalduraywish.com/): البلد والرواشين والغوص وجبل رضوى. النص الكامل: https://yanbu.naifalduraywish.com/llms-full.txt، والأماكن: https://yanbu.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن الدمام والخبر والظهران](https://dammam.naifalduraywish.com/): الكورنيش وإثراء وبئر الخير وتاروت. النص الكامل: https://dammam.naifalduraywish.com/llms-full.txt، والأماكن: https://dammam.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن عسير](https://asir.naifalduraywish.com/): أبها والسودة ورجال ألمع وتهامة. النص الكامل: https://asir.naifalduraywish.com/llms-full.txt، والأماكن: https://asir.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن حايل](https://hail.naifalduraywish.com/): أجا وسلمى وجبة ونقوشها. النص الكامل: https://hail.naifalduraywish.com/llms-full.txt، والأماكن: https://hail.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن القصيم](https://qassim.naifalduraywish.com/): بريدة وعنيزة والتمور والنفود. النص الكامل: https://qassim.naifalduraywish.com/llms-full.txt، والأماكن: https://qassim.naifalduraywish.com/places.json
