@@ -1,10 +1,10 @@
 # أشياء لا تعرفها
 
-> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وينبع والدمام والخبر والظهران وعسير والباحة وجازان وتبوك والجوف والحدود الشمالية وحايل والقصيم والعلا والدرعية وشقراء وأشيقر: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
+> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وينبع والدمام والخبر والظهران وعسير والباحة وجازان وتبوك والجوف والحدود الشمالية وحايل والقصيم والعلا والدرعية وشقراء وأشيقر، وعن البحرين كلها: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
 
 إعداد: نايف الدريويش (Naif Alduraywish). أدلة مستقلة لا تمثل أي جهة رسمية.
 
-## المدن
+## مدن السعودية ومناطقها
 
 - [أشياء لا تعرفها عن الأحساء](https://ahsa.naifalduraywish.com/): واحة النخيل وجبل القارة والقيصرية. النص الكامل: https://ahsa.naifalduraywish.com/llms-full.txt، والأماكن: https://ahsa.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن مكة](https://makkah.naifalduraywish.com/): المسجد الحرام وجبال مكة وأسواقها. النص الكامل: https://makkah.naifalduraywish.com/llms-full.txt، والأماكن: https://makkah.naifalduraywish.com/places.json
@@ -25,3 +25,7 @@
 - [أشياء لا تعرفها عن العلا](https://alula.naifalduraywish.com/): الحجر وجبل الفيل والديرة. النص الكامل: https://alula.naifalduraywish.com/llms-full.txt، والأماكن: https://alula.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الدرعية](https://diriyah.naifalduraywish.com/): حي الطريف والبجيري ووادي حنيفة. النص الكامل: https://diriyah.naifalduraywish.com/llms-full.txt، والأماكن: https://diriyah.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن شقراء وأشيقر](https://shaqra.naifalduraywish.com/): بلدتا الطين والوشم وملح القصب. النص الكامل: https://shaqra.naifalduraywish.com/llms-full.txt، والأماكن: https://shaqra.naifalduraywish.com/places.json
+
+## خارج السعودية
+
+- [أشياء لا تعرفها عن البحرين](https://bahrain.naifalduraywish.com/): اللؤلؤ ودلمون والمحرق وشجرة الحياة. النص الكامل: https://bahrain.naifalduraywish.com/llms-full.txt، والأماكن: https://bahrain.naifalduraywish.com/places.json
