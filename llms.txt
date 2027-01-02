@@ -1,6 +1,6 @@
 # أشياء لا تعرفها
 
-> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وينبع والدمام والخبر والظهران وحفر الباطن وعسير والباحة وجازان ونجران وتبوك والبحر الأحمر والجوف والحدود الشمالية وحايل والقصيم والعلا والدرعية وشقراء وأشيقر وسدير والزلفي والغاط والخرج وحوطة بني تميم ووادي الدواسر والأفلاج، وعن البحرين والكويت وقطر: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
+> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وينبع والدمام والخبر والظهران وحفر الباطن وعسير والباحة وجازان ونجران وتبوك والبحر الأحمر والجوف والحدود الشمالية وحايل والقصيم والعلا والدرعية وشقراء وأشيقر وسدير والزلفي والغاط والخرج وحوطة بني تميم ووادي الدواسر والأفلاج، وعن البحرين والكويت وقطر والإمارات وعُمان واليمن: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
 
 إعداد: نايف الدريويش (Naif Alduraywish). أدلة مستقلة لا تمثل أي جهة رسمية.
 
@@ -37,3 +37,6 @@
 - [أشياء لا تعرفها عن البحرين](https://bahrain.naifalduraywish.com/): اللؤلؤ ودلمون والمحرق وشجرة الحياة. النص الكامل: https://bahrain.naifalduraywish.com/llms-full.txt، والأماكن: https://bahrain.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الكويت](https://kuwait.naifalduraywish.com/): المباركية والسدو وفيلكا والسفن والبر. النص الكامل: https://kuwait.naifalduraywish.com/llms-full.txt، والأماكن: https://kuwait.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن قطر](https://qatar.naifalduraywish.com/): سوق واقف والزبارة والقرم وحكاية العنابي. النص الكامل: https://qatar.naifalduraywish.com/llms-full.txt، والأماكن: https://qatar.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن الإمارات](https://uae.naifalduraywish.com/): سبع إمارات وحساب الدرور والأفلاج والحصون. النص الكامل: https://uae.naifalduraywish.com/llms-full.txt، والأماكن: https://uae.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن عُمان](https://oman.naifalduraywish.com/): قلاع وأفلاج ولبان وسلاحف وخريف ظفار. النص الكامل: https://oman.naifalduraywish.com/llms-full.txt، والأماكن: https://oman.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن اليمن](https://yemen.naifalduraywish.com/): القمريات والبن وبيوت الطين وسقطرى. النص الكامل: https://yemen.naifalduraywish.com/llms-full.txt، والأماكن: https://yemen.naifalduraywish.com/places.json
