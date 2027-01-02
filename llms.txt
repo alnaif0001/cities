@@ -1,6 +1,6 @@
 # أشياء لا تعرفها
 
-> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وينبع والدمام والخبر والظهران وعسير والباحة وجازان وتبوك والجوف والحدود الشمالية وحايل والقصيم والعلا والدرعية وشقراء وأشيقر، وعن البحرين كلها: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
+> أدلة مستقلة عن الأحساء ومكة والمدينة المنورة والرياض وجدة والطائف وينبع والدمام والخبر والظهران وحفر الباطن وعسير والباحة وجازان ونجران وتبوك والبحر الأحمر والجوف والحدود الشمالية وحايل والقصيم والعلا والدرعية وشقراء وأشيقر وسدير والزلفي والغاط والخرج وحوطة بني تميم ووادي الدواسر والأفلاج، وعن البحرين والكويت وقطر: معالم وأكل ومسارات وأجوبة، من إعداد نايف الدريويش.
 
 إعداد: نايف الدريويش (Naif Alduraywish). أدلة مستقلة لا تمثل أي جهة رسمية.
 
@@ -14,10 +14,13 @@
 - [أشياء لا تعرفها عن الطائف](https://taif.naifalduraywish.com/): الورد والهدا والشفا وبيوت المصيف. النص الكامل: https://taif.naifalduraywish.com/llms-full.txt، والأماكن: https://taif.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن ينبع](https://yanbu.naifalduraywish.com/): البلد والرواشين والغوص وجبل رضوى. النص الكامل: https://yanbu.naifalduraywish.com/llms-full.txt، والأماكن: https://yanbu.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الدمام والخبر والظهران](https://dammam.naifalduraywish.com/): الكورنيش وإثراء وبئر الخير وتاروت. النص الكامل: https://dammam.naifalduraywish.com/llms-full.txt، والأماكن: https://dammam.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن حفر الباطن](https://hafar.naifalduraywish.com/): الآبار ووادي الباطن والقيصومة والربيع. النص الكامل: https://hafar.naifalduraywish.com/llms-full.txt، والأماكن: https://hafar.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن عسير](https://asir.naifalduraywish.com/): أبها والسودة ورجال ألمع وتهامة. النص الكامل: https://asir.naifalduraywish.com/llms-full.txt، والأماكن: https://asir.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الباحة](https://baha.naifalduraywish.com/): ذي عين والعقبة والغابات وجبل شدا. النص الكامل: https://baha.naifalduraywish.com/llms-full.txt، والأماكن: https://baha.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن جازان](https://jazan.naifalduraywish.com/): فرسان وفيفا والفل والبن ووادي لجب. النص الكامل: https://jazan.naifalduraywish.com/llms-full.txt، والأماكن: https://jazan.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن نجران](https://najran.naifalduraywish.com/): الأخدود وحمى وبيوت الطين والربع الخالي. النص الكامل: https://najran.naifalduraywish.com/llms-full.txt، والأماكن: https://najran.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن تبوك](https://tabuk.naifalduraywish.com/): الديسة وحسمى وجبل اللوز والبحر الأحمر. النص الكامل: https://tabuk.naifalduraywish.com/llms-full.txt، والأماكن: https://tabuk.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن وجهة البحر الأحمر](https://redsea.naifalduraywish.com/): المنتجعات المفتوحة والأسعار وأملج والوجه. النص الكامل: https://redsea.naifalduraywish.com/llms-full.txt، والأماكن: https://redsea.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الجوف](https://jawf.naifalduraywish.com/): قلعة مارد والرجاجيل والزيتون وملح القريات. النص الكامل: https://jawf.naifalduraywish.com/llms-full.txt، والأماكن: https://jawf.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الحدود الشمالية](https://northern.naifalduraywish.com/): درب زبيدة ولينة وعرعر والتابلاين. النص الكامل: https://northern.naifalduraywish.com/llms-full.txt، والأماكن: https://northern.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن حايل](https://hail.naifalduraywish.com/): أجا وسلمى وجبة ونقوشها. النص الكامل: https://hail.naifalduraywish.com/llms-full.txt، والأماكن: https://hail.naifalduraywish.com/places.json
@@ -25,7 +28,12 @@
 - [أشياء لا تعرفها عن العلا](https://alula.naifalduraywish.com/): الحجر وجبل الفيل والديرة. النص الكامل: https://alula.naifalduraywish.com/llms-full.txt، والأماكن: https://alula.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن الدرعية](https://diriyah.naifalduraywish.com/): حي الطريف والبجيري ووادي حنيفة. النص الكامل: https://diriyah.naifalduraywish.com/llms-full.txt، والأماكن: https://diriyah.naifalduraywish.com/places.json
 - [أشياء لا تعرفها عن شقراء وأشيقر](https://shaqra.naifalduraywish.com/): بلدتا الطين والوشم وملح القصب. النص الكامل: https://shaqra.naifalduraywish.com/llms-full.txt، والأماكن: https://shaqra.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن سدير والزلفي والغاط](https://sudair.naifalduraywish.com/): مرقب منيخ وديرة الغاط ونفود الثويرات. النص الكامل: https://sudair.naifalduraywish.com/llms-full.txt، والأماكن: https://sudair.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن الخرج وحوطة بني تميم](https://kharj.naifalduraywish.com/): العيون واليمامة والوعول وبرتقال الحريق. النص الكامل: https://kharj.naifalduraywish.com/llms-full.txt، والأماكن: https://kharj.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن وادي الدواسر والأفلاج](https://dawasir.naifalduraywish.com/): الفاو وبحيرات ليلى وجبل التوباد وقصور الوادي. النص الكامل: https://dawasir.naifalduraywish.com/llms-full.txt، والأماكن: https://dawasir.naifalduraywish.com/places.json
 
 ## خارج السعودية
 
 - [أشياء لا تعرفها عن البحرين](https://bahrain.naifalduraywish.com/): اللؤلؤ ودلمون والمحرق وشجرة الحياة. النص الكامل: https://bahrain.naifalduraywish.com/llms-full.txt، والأماكن: https://bahrain.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن الكويت](https://kuwait.naifalduraywish.com/): المباركية والسدو وفيلكا والسفن والبر. النص الكامل: https://kuwait.naifalduraywish.com/llms-full.txt، والأماكن: https://kuwait.naifalduraywish.com/places.json
+- [أشياء لا تعرفها عن قطر](https://qatar.naifalduraywish.com/): سوق واقف والزبارة والقرم وحكاية العنابي. النص الكامل: https://qatar.naifalduraywish.com/llms-full.txt، والأماكن: https://qatar.naifalduraywish.com/places.json
